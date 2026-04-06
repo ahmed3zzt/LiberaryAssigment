@@ -28,7 +28,7 @@ public class SecBook extends Book {
         return "SecBook{" +
                 "authors=" + authors +
                 ", code='" + code + '\'' +
-                ", Title='" + Title + '\'' +
+                ", Title='" + title + '\'' +
                 '}';
     }
 }
