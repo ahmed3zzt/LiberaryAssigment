@@ -1,6 +1,6 @@
 package models;
 
-public class Book {
+public abstract class  Book implements Comparable<Book>,Reportable{
     protected int code;
     protected String title;
     protected Boolean isBooked;
@@ -36,7 +36,7 @@ public class Book {
     }
 
     public void setTitle(String title) {
-        title = title;
+        this.title = title;
     }
 
     @Override
@@ -45,5 +45,10 @@ public class Book {
                 "code='" + code + '\'' +
                 ", Title='" + title + '\'' +
                 '}';
+    }
+
+    @Override
+    public int compareTo(Book o) {
+        return Integer.compare(this.code,o.code);
     }
 }

@@ -1,7 +1,7 @@
 package models;
 
 
-public class LitBook {
+public class LitBook extends Book {
     private Author author;
     private Category category;
 
@@ -9,6 +9,12 @@ public class LitBook {
     }
 
     public LitBook(Author author, Category category) {
+        this.author = author;
+        this.category = category;
+    }
+
+    public LitBook(int code, String title, Author author, Category category) {
+        super(code, title);
         this.author = author;
         this.category = category;
     }

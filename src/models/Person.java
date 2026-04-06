@@ -1,6 +1,6 @@
 package models;
 
-public class Person {
+public class Person implements Reportable{
     protected String name;
     protected String code;
 

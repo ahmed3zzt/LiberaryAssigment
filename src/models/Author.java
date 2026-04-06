@@ -3,7 +3,7 @@ package models;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Author extends Person{
+public class Author extends Person implements Reportable{
     private List<Book> books;
 
     public Author() {
@@ -26,7 +26,7 @@ public class Author extends Person{
     @Override
     public String toString() {
         return "Author{" +
-                "books=" + (books.isEmpty()?"Book Is Empty" : books) +
+                "books=" + (books.isEmpty()?"Book Is Empty" :  books.stream().map(b -> b.getTitle()).collect(java.util.stream.Collectors.joining(", "))) +
                 ", name='" + name + '\'' +
                 ", code='" + code + '\'' +
                 '}';

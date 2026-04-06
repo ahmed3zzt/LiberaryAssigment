@@ -11,12 +11,22 @@ public class Student extends Person{
     this.borrowBooks = new ArrayList<Book>();
     }
 
+    public Student(String studentNumber, List<Book> borrowBooks) {
+        this.studentNumber = studentNumber;
+        this.borrowBooks = borrowBooks;
+    }
+
+    public Student(String name, String code, String studentNumber, List<Book> borrowBooks) {
+        super(name, code);
+        this.studentNumber = studentNumber;
+        this.borrowBooks = borrowBooks;
+    }
 
     public Student(String name, String code) {
         super(name, code);
         this.borrowBooks = new ArrayList<Book>();
     }
-    public void BorrowBook (Book book){
+    public void borrowBook(Book book){
         if (!book.getBooked()){
             book.setBooked(true);
             this.borrowBooks.add(book);

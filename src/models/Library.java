@@ -3,20 +3,23 @@ package models;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Liberary {
+public class Library implements Reportable{
     private String name;
     private String code;
-    // TODO  Update This
     List<Book> books;
 
-    public Liberary() {
+    public Library() {
         this.books = new ArrayList<Book>();
     }
 
-    public Liberary(String name, String code) {
+    public Library(String name, String code) {
         this.name = name;
         this.code = code;
         this.books = new ArrayList<>();
+    }
+
+    public void addBook(Book book) {
+        this.books.add(book);
     }
 
     public String getName() {
@@ -45,7 +48,7 @@ public class Liberary {
 
     @Override
     public String toString() {
-        return "Liberary{" +
+        return "Library{" +
                 "name='" + name + '\'' +
                 ", code='" + code + '\'' +
                 ", books = " + (books.isEmpty() ? "Books Is Empty" : books) +

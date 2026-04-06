@@ -1,6 +1,6 @@
 package models;
 
-public class Category {
+public class Category implements Reportable{
     private String name;
     private String code;
     private String description;
